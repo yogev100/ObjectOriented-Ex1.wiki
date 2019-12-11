@@ -1,1 +1,1 @@
-There are 4 Junit test classes that with which we tested the correctness of all the methods of each class, where to throw errors and when a certain method was wrong, and with the help of these classes we fixed the methods that we failed to test.
+There are 4 Junit test classes that with them we tested the correctness of all the methods of each class, where to throw exceptions and when a certain method was wrong, and with the help of these classes we fixed the methods that we failed to test.
